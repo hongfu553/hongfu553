@@ -34,3 +34,25 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-C2570C?style=flat-square&logo=cloudflare&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-1E7E34?style=flat-square&logo=android&logoColor=white)
+
+### Activity
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=hongfu553&show_icons=true&count_private=true&hide_border=true&theme=dark&bg_color=0d1117">
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=hongfu553&show_icons=true&count_private=true&hide_border=true&theme=default" alt="GitHub stats" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hongfu553&layout=compact&hide_border=true&theme=dark&bg_color=0d1117">
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hongfu553&layout=compact&hide_border=true&theme=default" alt="Top languages" height="165">
+  </picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=hongfu553&theme=dark&hide_border=true&background=0d1117">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hongfu553&theme=default&hide_border=true" alt="GitHub streak">
+</picture>
+
+<br>
+
+<sub><img src="https://komarev.com/ghpvc/?username=hongfu553&label=profile%20views&color=555555&style=flat-square" alt="Profile views"></sub>
