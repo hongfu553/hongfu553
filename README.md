@@ -6,9 +6,17 @@
 
 [網站 tofulab.org](https://www.tofulab.org) · [Email me@tofulab.org](mailto:me@tofulab.org)
 
-### 專案與經歷
+### 專案
 
-- **[台北城市儀表板](https://github.com/sitcon-hackathon2024-archive/team7_Taipei-City-Dashboard)**（2024）：SITCON Hackathon 團隊作品，串接 TDX 運輸資料 API
+- **[NCUT-Internet-Auto-Login](https://github.com/hongfu553/NCUT-Internet-Auto-Login)**：校園網路自動登入工具，支援 Windows、macOS 與 OpenWrt 路由器
+- **[QuizWeb](https://github.com/hongfu553/NCUT-MIS-Exam-QuizWeb)**：部署在 Cloudflare Pages 的線上刷題系統，支援隨機出題與錯題複習
+- **hid-cougar-revenger**：Linux 核心 HID 驅動，讓 Ubuntu 能顯示 COUGAR 無線滑鼠的電量
+- **[台北城市儀表板](https://github.com/sitcon-hackathon2024-archive/team7_Taipei-City-Dashboard)**：SITCON Hackathon 2024 團隊作品，串接 TDX 運輸資料 API
+
+[看全部專案](https://www.tofulab.org/projects/)
+
+### 經歷
+
 - **Powertech 青少年科技創作競賽**（2023）：全國賽冠軍
 - **學生自治**：第六屆學生會會長、畢聯會總籌
 
