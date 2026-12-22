@@ -35,7 +35,7 @@
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-1E7E34?style=flat-square&logo=android&logoColor=white)
 
-### Activity
+### GitHub 動態
 
 <p>
   <picture>
